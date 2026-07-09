@@ -1,0 +1,59 @@
+body {
+  background-color: #f8fafc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #334155;
+  text-align: center;
+  padding-top: 80px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+p {
+  margin-bottom: 40px;
+  color: #416daa;
+}
+
+.btn {
+  border:none;
+  cursor: pointer;
+  margin: 0 10px; 
+  transition: all 0.3s ease;
+}
+
+.btn-primario {
+  background-color: rgba(15, 124, 214, 0.671); 
+  color: #f8fafc;
+  border-radius: 8px;
+
+
+}
+
+.btn-primario:hover {
+  background-color: blue;
+
+}
+
+.btn-outline {
+  background-color:transparent;
+  color: green;
+  border: 1px solid green;
+}
+
+.btn-outline:hover {
+background-color: green;
+color: white;
+
+}
+
+.btn-peligro {
+  background-color: red;
+  color: white;
+}
+
+.btn-peligro:hover {
+box-shadow: 0 5px 15px red;
+transform: translateY(-2px);
+
+}

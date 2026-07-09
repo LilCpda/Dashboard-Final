@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppwiseMusic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">🎧 AppwiseMusic</h2>
+
+            <nav class="menu">
+                <ul>
+                    <li>🏠 Inicio</li>
+                    <li>🔎 Buscar</li>
+                    <li>📚 Tu Biblioteca</li>
+                </ul>
+            </nav>
+
+            <div class="playlists">
+                <h4>Playlists</h4>
+
+                <ul>
+                    <li>❤️ Liked Songs</li>
+                    <li>🎵 Lo-Fi</li>
+                    <li>🎤 Rap</li>
+                    <li>🎸 Rock</li>
+                    <li>🥁 Salsa</li>
+                </ul>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO -->
+        <main class="main-content">
+
+            <!-- NAVBAR -->
+            <header class="navbar">
+
+                <div class="nav-left">
+                    <button>◀</button>
+                    <button>▶</button>
+                </div>
+
+                <div class="nav-right">
+                    <button class="premium-btn">
+                        Explorar Premium
+                    </button>
+
+                    <div class="user-avatar">
+                        N
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- PRIMERA SECCIÓN -->
+
+            <section class="albums-section">
+
+                <h2>Hecho para ti</h2>
+
+                <div class="albums-grid">
+
+                    <div class="album-card">
+                        <img src="./assets/Lofi.png" alt="Lo-fi Coding">
+                        <h3>Lo-Fi Coding</h3>
+                        <p>Para preguntarle a ChatGPT por qué no sirve el CSS.</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets/RaPcover.jpg" alt="90s Rap">
+                        <h3>90s 00s Rap</h3>
+                        <p>East and West Classics.</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets/fn.jpg" alt="Podcasts">
+                        <h3>News Podcasts</h3>
+                        <p>The end of the world. Get over it.</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets//1900x1900-000000-80-0-0.jpg" alt="Cumbia">
+                        <h3>Cumbia</h3>
+                        <p>Pa' armar quilombo.</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets//La fania.jpg" alt="Caribe">
+                        <h3>Caribe</h3>
+                        <p>Salsa y béisbol.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SEGUNDA SECCIÓN -->
+
+            <section class="albums-section">
+
+                <h2>Escuchado recientemente</h2>
+
+                <div class="albums-grid">
+
+                    <div class="album-card">
+                        <img src="./assets/Baby_Keem_-_Casino.png" alt="House Money">
+                        <h3>House Money</h3>
+                        <p>Baby Keem ft. Kendrick Lamar</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets/Lofi.png" alt="Lo-Fi Coding">
+                        <h3>Study Beats</h3>
+                        <p>Música para concentrarte.</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets/RaPcover.jpg" alt="90s Rap">
+                        <h3>Hip Hop</h3>
+                        <p>Rap clásico y moderno.</p>
+                    </div>
+
+                    <div class="album-card">
+                        <img src="./assets/La fania.jpg" alt="Caribe">
+                        <h3>Salsa Mix</h3>
+                        <p>Grandes éxitos del Caribe.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- REPRODUCTOR -->
+
+    <footer class="music-player">
+
+        <div class="song-info">
+
+            <img src="./assets//Baby_Keem_-_Casino.png" alt="Portada">
+
+            <div>
+                <h4>House Money</h4>
+                <p>Baby Keem ft. Kendrick Lamar</p>
+            </div>
+
+        </div>
+
+        <audio controls>
+            <source src="./assets//Baby Keem - House Money.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio.
+        </audio>
+
+        <div class="volume">
+            🔊
+            <input type="range">
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

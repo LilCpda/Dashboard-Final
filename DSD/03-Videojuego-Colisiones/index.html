@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <style>
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: black;
+    gap: 12px;
+    background-color: #08065c;
+
+  }
+
+  h1 {
+    font-size: 1.6rem;
+    color: #e94560;
+  }
+
+  #puntaje {
+    font-size: 1.3rem;
+    color: #f6a500;
+    font-weight: bold;
+  }
+
+  canvas {
+    border: 3px solid #e94560;
+    border-radius: 8px;
+  }
+
+  #instrucciones {
+    font-size: 0.85rem;
+    color: #aaa;
+  }
+</style>
+</head>
+
+<body>
+  <h1>🚗 Esquiva los Autos</h1>
+
+  <div id="puntaje">
+    Puntaje: <span id="score">0</span>
+  </div>
+
+  <canvas id="game" width="400" height="600"></canvas>
+
+  <p id="instrucciones">
+    ⬅️➡️ Flechas de teclado para moverse
+  </p>
+
+  <script src="app.js"></script>
+</body>
+</html>

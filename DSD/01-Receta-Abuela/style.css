@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  margin:0;
+  padding: 0;
+}
+body {
+  font-family: "Georgia", serif;
+  background-color: #F5F5DC;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+    max-width: 750px;
+    margin:0 auto;
+    padding: 40px 20px;
+    
+    
+}
+
+img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #c94b6b;
+    margin-top: 30px;
+    padding-bottom: 5px;
+    text-align: center;
+
+}
+
+h2 {
+    color: #c94b6b;
+    margin-top: 30px;
+    border-bottom: 2px solid #e5a4b4;
+    padding-bottom: 5px;
+}
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.20);
+}
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+.footer {
+    text-align: center;
+    color: #e63946;
+    font-style: italic;
+    margin-top:30px;
+    font-size: 1.2rem;
+}
